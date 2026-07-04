@@ -1,0 +1,23 @@
+# TV Time → Trakt Import Config
+# Copy this file to config.yaml, fill in your values, then run:
+#   python tv_time_to_trakt.py
+
+# Trakt API client ID — create one at https://trakt.tv/oauth/applications
+trakt_client_id: "YOUR_CLIENT_ID_HERE"
+
+# Path to your TV Time GDPR export directory
+# Download from: TV Time → Settings → Request Data Export
+data_dir: "/path/to/gdpr-export"
+
+# Directory where output files are written (default: current directory)
+output_dir: "."
+
+# What to import: "shows" — movies are not yet implemented
+content_type: "shows"
+
+# Set to false to skip rewatch events and import only first watches
+include_rewatches: true
+
+# Episode ID type written to the CSV: "trakt", "tvdb", "tmdb", or "imdb"
+# "trakt" is recommended — always present and unambiguous
+id_preference: "trakt"

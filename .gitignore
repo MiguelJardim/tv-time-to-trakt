@@ -1,0 +1,11 @@
+config.yaml
+*.csv
+*.log
+*_cache.json
+*.bak
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+.DS_Store
